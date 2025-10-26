@@ -13,9 +13,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\whgoa\\OneDrive\\Documents\\ECPI\\2025\\Term 8\\SDC320 Advanced Object-Oriented Programming with C#\\Source\\SDC320-Project\\SDC320-Project.csproj",
-      "projectName": "SDC320-Project",
-      "projectPath": "C:\\Users\\whgoa\\OneDrive\\Documents\\ECPI\\2025\\Term 8\\SDC320 Advanced Object-Oriented Programming with C#\\Source\\SDC320-Project\\SDC320-Project.csproj",
+      "projectUniqueName": "C:\\Users\\whgoa\\OneDrive\\Documents\\ECPI\\2025\\Term 8\\SDC320 Advanced Object-Oriented Programming with C#\\Source\\SDC320-Project\\3.8 Project.csproj",
+      "projectName": "3.8 Project",
+      "projectPath": "C:\\Users\\whgoa\\OneDrive\\Documents\\ECPI\\2025\\Term 8\\SDC320 Advanced Object-Oriented Programming with C#\\Source\\SDC320-Project\\3.8 Project.csproj",
       "packagesPath": "C:\\Users\\whgoa\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\whgoa\\OneDrive\\Documents\\ECPI\\2025\\Term 8\\SDC320 Advanced Object-Oriented Programming with C#\\Source\\SDC320-Project\\obj\\",
       "projectStyle": "PackageReference",

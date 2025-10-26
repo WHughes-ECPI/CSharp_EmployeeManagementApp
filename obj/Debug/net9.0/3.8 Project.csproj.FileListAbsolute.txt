@@ -1,0 +1,14 @@
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320 Advanced Object-Oriented Programming with C#\Source\3.8 Project\bin\Debug\net9.0\3.8 Project.exe
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320 Advanced Object-Oriented Programming with C#\Source\3.8 Project\bin\Debug\net9.0\3.8 Project.deps.json
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320 Advanced Object-Oriented Programming with C#\Source\3.8 Project\bin\Debug\net9.0\3.8 Project.runtimeconfig.json
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320 Advanced Object-Oriented Programming with C#\Source\3.8 Project\bin\Debug\net9.0\3.8 Project.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320 Advanced Object-Oriented Programming with C#\Source\3.8 Project\bin\Debug\net9.0\3.8 Project.pdb
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320 Advanced Object-Oriented Programming with C#\Source\3.8 Project\obj\Debug\net9.0\3.8 Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320 Advanced Object-Oriented Programming with C#\Source\3.8 Project\obj\Debug\net9.0\3.8 Project.AssemblyInfoInputs.cache
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320 Advanced Object-Oriented Programming with C#\Source\3.8 Project\obj\Debug\net9.0\3.8 Project.AssemblyInfo.cs
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320 Advanced Object-Oriented Programming with C#\Source\3.8 Project\obj\Debug\net9.0\3.8 Project.csproj.CoreCompileInputs.cache
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320 Advanced Object-Oriented Programming with C#\Source\3.8 Project\obj\Debug\net9.0\3.8 Project.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320 Advanced Object-Oriented Programming with C#\Source\3.8 Project\obj\Debug\net9.0\refint\3.8 Project.dll
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320 Advanced Object-Oriented Programming with C#\Source\3.8 Project\obj\Debug\net9.0\3.8 Project.pdb
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320 Advanced Object-Oriented Programming with C#\Source\3.8 Project\obj\Debug\net9.0\3.8 Project.genruntimeconfig.cache
+C:\Users\whgoa\OneDrive\Documents\ECPI\2025\Term 8\SDC320 Advanced Object-Oriented Programming with C#\Source\3.8 Project\obj\Debug\net9.0\ref\3.8 Project.dll
