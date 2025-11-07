@@ -10,7 +10,6 @@ It has full CRUD functionality and utilizes SQLite Database for data persistence
 - Project planning and task management
 - Software development and debugging
 - Writing documentation
-- Collaboration and communication within a team
 
 ## Link to Project
 (https://github.com/WHughes-ECPI/SDC320-Project.git)
